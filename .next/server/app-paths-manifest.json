@@ -1,0 +1,8 @@
+{
+  "/page": "app/page.js",
+  "/auth/page": "app/auth/page.js",
+  "/matches/page": "app/matches/page.js",
+  "/matches/[id]/page": "app/matches/[id]/page.js",
+  "/matches/[id]/score/page": "app/matches/[id]/score/page.js",
+  "/matches/[id]/complete/page": "app/matches/[id]/complete/page.js"
+}
